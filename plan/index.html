@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>План лечения — Эмаль</title>
+  <meta name="description" content="Сколько будет стоить лечение: выберите, что у вас, отметьте нужное и увидите сумму. Концепт студии Scafus, цены вымышлены.">
+  <meta name="theme-color" content="#9DEBDC">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/booking.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <!-- js: есть скрипты; arriving: пришли с другой страницы -->
+  <script>(function(d){d.classList.add("js");try{if(sessionStorage.getItem("emal-wipe")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("arriving");sessionStorage.removeItem("emal-wipe")}catch(e){}})(document.documentElement)</script>
+  <script src="../vendor/lenis.min.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/clinic.js" defer></script>
+  <script src="../js/layout.js" defer></script>
+  <script src="../js/plan.js" defer></script>
+  <script src="../js/booking.js" defer></script>
+  <script src="../js/site.js" defer></script>
+</head>
+<body data-page="plan">
+  <a class="skip" href="#main">К содержанию</a>
+
+  <!-- Простая шапка на случай, если скрипты не загрузились. Полную шапку рисует js/layout.js -->
+  <header class="header is-mint" data-header>
+    <a class="wordmark wordmark--text" href="../index.html">Эмаль</a>
+    <nav class="nav" aria-label="Основное меню">
+        <a href="../services/index.html">Услуги и цены</a>
+        <a href="../veneers/index.html">Виниры</a>
+        <a href="../plan/index.html" aria-current="page">План лечения</a>
+        <a href="../doctors/index.html">Врачи</a>
+        <a href="../contacts/index.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section class="head head--low" data-tone="mint" aria-labelledby="page-title">
+      <div class="wrap">
+        <h1 id="page-title">Сколько будет стоить лечение</h1>
+        <p>Отметьте, что вам нужно. Цифры ориентировочные, точные будут после осмотра.</p>
+      </div>
+    </section>
+
+    <!-- Строки ниже видны и без скриптов. Со скриптами их заново рисует js/plan.js из js/data.js: меняете цену там, поменяйте и здесь -->
+    <section class="calc" data-hero aria-label="Расчёт">
+      <div class="wrap">
+        <div class="calc__ask">
+          <h2 id="ask-title">Что у&nbsp;вас</h2>
+          <div class="choices" role="radiogroup" aria-labelledby="ask-title" data-plan-choice>
+            <label class="choice"><input type="radio" name="situation" checked><span>Болит зуб</span></label>
+            <label class="choice"><input type="radio" name="situation"><span>Нет зуба</span></label>
+            <label class="choice"><input type="radio" name="situation"><span>Хочу ровные</span></label>
+            <label class="choice"><input type="radio" name="situation"><span>Хочу светлее</span></label>
+            <label class="choice"><input type="radio" name="situation"><span>Давно не был</span></label>
+          </div>
+          <p class="calc__say" data-plan-say>Сначала снимем боль, обычно в&nbsp;день обращения. Каналы и&nbsp;коронка нужны не&nbsp;всегда, это покажет снимок.</p>
+        </div>
+        <div class="calc__items">
+          <h2>Из чего складывается цена</h2>
+          <ul data-plan-rows>
+            <li class="item"><input type="checkbox" id="item-0" checked disabled><label class="item__name" for="item-0">Снимок и план</label><p class="item__price">3&nbsp;500&nbsp;₽</p><p class="item__note">Находим причину и показываем её вам</p></li>
+            <li class="item"><input type="checkbox" id="item-1" checked disabled><label class="item__name" for="item-1">Пломба</label><p class="item__price">9&nbsp;000&nbsp;₽</p><p class="item__note">Под микроскопом, за один визит</p></li>
+            <li class="item"><input type="checkbox" id="item-2" disabled><label class="item__name" for="item-2">Лечение канала</label><p class="item__price">18&nbsp;000&nbsp;₽</p><p class="item__note">Если воспаление дошло до нерва</p></li>
+            <li class="item"><input type="checkbox" id="item-3" disabled><label class="item__name" for="item-3">Коронка</label><p class="item__price">38&nbsp;000&nbsp;₽</p><p class="item__note">Если от зуба осталось мало своих стенок</p></li>
+          </ul>
+        </div>
+        <aside class="sum" aria-label="Итог">
+          <p class="sum__label">Итого</p>
+          <p class="sum__price" data-price>12&nbsp;500&nbsp;₽</p>
+          <p class="sum__visits" data-plan-visits>1–3 визита, до&nbsp;трёх недель</p>
+          <a class="button" href="../contacts/index.html#booking" data-book data-plan-book>Записаться<span>&nbsp;с&nbsp;планом</span></a>
+          <p class="sum__near" data-plan-near></p>
+        </aside>
+        <p class="sr-only" aria-live="polite" data-plan-live></p>
+      </div>
+    </section>
+
+    <section class="part" data-cta-stop aria-labelledby="exact-title">
+      <div class="wrap">
+        <h2 id="exact-title">Как цифры станут точными</h2>
+        <ol class="steps exact">
+          <li><strong>Снимок</strong><span>Стоя, несколько секунд. Сразу смотрим его вместе на&nbsp;экране.</span></li>
+          <li><strong>План</strong><span>Что лечить сейчас, что подождёт и&nbsp;сколько стоит каждая строка.</span></li>
+          <li><strong>Решение</strong><span>План остаётся у&nbsp;вас. Решать в&nbsp;кресле не&nbsp;просим.</span></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал рисует js/layout.js -->
+  <footer class="footer" data-footer><div class="wrap"><p>Концепт студии Scafus. Клиника, врачи и цены вымышлены.</p></div></footer>
+</body>
+</html>

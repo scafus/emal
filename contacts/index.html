@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Контакты и запись — Эмаль</title>
+  <meta name="description" content="Адрес, часы работы и схема прохода к стоматологии «Эмаль». Форма записи. Концепт студии Scafus.">
+  <meta name="theme-color" content="#9DEBDC">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/booking.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <!-- js: есть скрипты; arriving: пришли с другой страницы -->
+  <script>(function(d){d.classList.add("js");try{if(sessionStorage.getItem("emal-wipe")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("arriving");sessionStorage.removeItem("emal-wipe")}catch(e){}})(document.documentElement)</script>
+  <script src="../vendor/lenis.min.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/clinic.js" defer></script>
+  <script src="../js/layout.js" defer></script>
+  <script src="../js/pages.js" defer></script>
+  <script src="../js/booking.js" defer></script>
+  <script src="../js/site.js" defer></script>
+</head>
+<body data-page="contacts">
+  <a class="skip" href="#main">К содержанию</a>
+
+  <!-- Простая шапка на случай, если скрипты не загрузились. Полную шапку рисует js/layout.js -->
+  <header class="header is-mint" data-header>
+    <a class="wordmark wordmark--text" href="../index.html">Эмаль</a>
+    <nav class="nav" aria-label="Основное меню">
+        <a href="../services/index.html">Услуги и цены</a>
+        <a href="../veneers/index.html">Виниры</a>
+        <a href="../plan/index.html">План лечения</a>
+        <a href="../doctors/index.html">Врачи</a>
+        <a href="../contacts/index.html" aria-current="page">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section class="head" data-tone="mint" aria-labelledby="page-title">
+      <div class="wrap">
+        <h1 id="page-title">Контакты</h1>
+        <div>
+          <p data-c-line>Световой переулок, 4, вход со&nbsp;двора, через арку.</p>
+          <p data-now></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="part part--white place" aria-label="Как нас найти">
+      <div class="wrap">
+        <div>
+          <h2>Адрес</h2>
+          <p data-c-address>Световой переулок, 4</p>
+          <p class="place__soft" data-c-entrance>вход со двора, через арку</p>
+          <h2>Часы</h2>
+          <p data-c-hours>Понедельник–суббота, 9:00–21:00</p>
+          <ul class="week" data-week aria-hidden="true"></ul>
+          <h2>Как пройти</h2>
+          <ol class="steps">
+            <li><strong>От остановки</strong><span>3 минуты вдоль Светового переулка.</span></li>
+            <li><strong>Арка</strong><span>В доме 4, со стороны переулка.</span></li>
+            <li><strong>Двор</strong><span>Дверь с табличкой «Эмаль», звонок справа.</span></li>
+          </ol>
+        </div>
+        <figure>
+          <svg class="scheme scheme--wide" viewBox="0 10 800 500" role="img" aria-labelledby="scheme-title scheme-desc">
+            <title id="scheme-title">Схема прохода к клинике</title>
+            <desc id="scheme-desc">От остановки на Световом переулке идти вправо до арки дома 4, пройти через арку во двор, вход в клинику слева во дворе.</desc>
+            <g fill="none" stroke="currentColor" stroke-width="3">
+              <path d="M0 380H800M0 452H800" />
+              <path d="M300 340V130H690V340H430M360 340H300" />
+              <path d="M360 340V300H430V340" stroke-dasharray="4 5" />
+              <path d="M300 130V40H690V130" stroke-dasharray="2 6" opacity="0.6" />
+            </g>
+            <path d="M96 416H395V200H520V150" fill="none" stroke="var(--ink)" stroke-width="10" />
+            <circle class="scheme__stop" cx="96" cy="416" r="11" />
+            <circle class="scheme__stop" cx="520" cy="138" r="11" />
+            <text x="60" y="482">Световой переулок</text>
+            <text x="116" y="444" class="soft">Остановка</text>
+            <text x="560" y="240" class="soft">Дом 4</text>
+            <text x="352" y="364" class="soft" text-anchor="end">арка</text>
+            <text x="320" y="80" class="soft">двор</text>
+            <text x="545" y="118">Вход в «Эмаль»</text>
+            <text x="120" y="360" class="soft">3 минуты пешком</text>
+          </svg>
+          <!-- На узком экране своя схема: вертикальная, почти один к одному, подписи не на линиях -->
+          <svg class="scheme scheme--narrow" viewBox="-16 30 382 450" role="img" aria-labelledby="scheme-title-n scheme-desc-n">
+            <title id="scheme-title-n">Схема прохода к клинике</title>
+            <desc id="scheme-desc-n">От остановки на Световом переулке идти вправо до арки дома 4, пройти через арку во двор, вход в клинику слева во дворе.</desc>
+            <g fill="none" stroke="currentColor" stroke-width="3">
+              <path d="M-16 368H366M-16 424H366" />
+              <path d="M110 330V150H340V330H190M140 330H110" />
+              <path d="M140 330V298H190V330" stroke-dasharray="4 5" />
+              <path d="M110 150V62H340V150" stroke-dasharray="2 6" opacity="0.6" />
+            </g>
+            <path d="M24 396H165V232H262V182" fill="none" stroke="var(--ink)" stroke-width="10" />
+            <circle class="scheme__stop" cx="24" cy="396" r="11" />
+            <circle class="scheme__stop" cx="262" cy="170" r="11" />
+            <text x="0" y="356" class="soft">Остановка</text>
+            <text x="186" y="401" class="soft">3 минуты пешком</text>
+            <text x="0" y="452">Световой переулок</text>
+            <text x="157" y="353" class="soft" text-anchor="end">арка</text>
+            <text x="206" y="290" class="soft">Дом 4</text>
+            <text x="126" y="108" class="soft">двор</text>
+            <text x="238" y="176" text-anchor="end">Вход в «Эмаль»</text>
+          </svg>
+          <figcaption class="scheme__caption">Схема не в масштабе. Адрес и клиника вымышлены.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="part booking" id="booking" aria-labelledby="booking-title" tabindex="-1">
+      <div class="wrap booking__grid">
+        <h2 id="booking-title">Запись</h2>
+        <div data-form-slot></div>
+        <noscript><p>Форма записи работает со включённым JavaScript.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал рисует js/layout.js -->
+  <footer class="footer" data-footer><div class="wrap"><p>Концепт студии Scafus. Клиника, врачи и цены вымышлены.</p></div></footer>
+</body>
+</html>

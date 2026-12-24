@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru" data-root="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Эмаль, стоматология</title>
+  <meta name="description" content="Стоматология «Эмаль»: сначала снимок и план с ценой, потом лечение. Концепт студии Scafus, клиника вымышлена.">
+  <meta name="theme-color" content="#9DEBDC">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <!-- Превью для ссылок. Адреса полные: при переезде на другой домен поменяйте их -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://scafus.github.io/emal/">
+  <meta property="og:title" content="Эмаль, стоматология">
+  <meta property="og:description" content="Сначала снимок и план с ценой, потом лечение. Концепт студии Scafus.">
+  <meta property="og:image" content="https://scafus.github.io/emal/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/booking.css">
+  <!-- js: есть скрипты; arriving: пришли с другой страницы -->
+  <script>(function(d){d.classList.add("js");try{if(sessionStorage.getItem("emal-wipe")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("arriving");sessionStorage.removeItem("emal-wipe")}catch(e){}})(document.documentElement)</script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/clinic.js" defer></script>
+  <script src="js/layout.js" defer></script>
+  <script src="js/booking.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/home.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">К содержанию</a>
+
+  <!-- Простая шапка на случай, если скрипты не загрузились. Полную шапку рисует js/layout.js -->
+  <header class="header is-mint" data-header>
+    <a class="wordmark wordmark--text" href="index.html">Эмаль</a>
+    <nav class="nav" aria-label="Основное меню">
+      <a href="services/index.html">Услуги и цены</a>
+      <a href="veneers/index.html">Виниры</a>
+      <a href="plan/index.html">План лечения</a>
+      <a href="doctors/index.html">Врачи</a>
+      <a href="contacts/index.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section class="hero" data-hero data-tone="mint" aria-labelledby="page-title">
+      <div class="hero__text">
+        <h1 id="page-title">Сначала снимок и&nbsp;цена. Лечение потом</h1>
+        <p>Первый визит длится сорок минут и&nbsp;стоит 3&nbsp;500&nbsp;₽. План&nbsp;остаётся у&nbsp;вас.</p>
+        <div class="hero__act">
+          <a class="button" href="contacts/index.html#booking" data-book data-service="">Записаться</a>
+          <a class="link" href="plan/index.html">Посчитать своё лечение</a>
+        </div>
+      </div>
+      <!-- Два одинаковых кадра: тёмный и светлый. При входе светлый один раз открывается поверх тёмного -->
+      <div class="hero__photo">
+        <img src="img/smile-dark.webp" srcset="img/smile-dark-960.webp 960w, img/smile-dark.webp 2400w" sizes="(max-width: 899px) 100vw, 90vw" alt="" aria-hidden="true">
+        <img data-light src="img/smile-light.webp" srcset="img/smile-light-960.webp 960w, img/smile-light.webp 2400w" sizes="(max-width: 899px) 100vw, 90vw" alt="Улыбка крупным планом">
+      </div>
+    </section>
+
+    <section class="near" aria-labelledby="near-title">
+      <div class="wrap">
+        <div>
+          <h2 id="near-title">Ближайшее свободное время</h2>
+          <p><span data-now>Понедельник–суббота, 9:00–21:00</span></p>
+        </div>
+        <div class="near__list" data-near></div>
+      </div>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title" tabindex="-1">
+      <div class="wrap">
+        <div class="services__side">
+          <h2 id="services-title">Услуги и&nbsp;цены</h2>
+          <div class="services__photo" data-services-photo aria-hidden="true"></div>
+        </div>
+        <div>
+          <ul data-services>
+            <li class="svc"><a href="services/index.html#hygiene"><img class="svc__pic" src="img/service-1.webp" alt="" loading="lazy"><h3>Гигиена</h3><span class="svc__price">от&nbsp;7&nbsp;500&nbsp;₽</span><span class="svc__text">Снимаем камень ультразвуком и налёт порошком, полируем. Показываем места, до которых не достаёт щётка.</span><span class="svc__time">за визит, 1 час</span></a></li>
+            <li class="svc"><a href="services/index.html#treatment"><img class="svc__pic" src="img/service-2.webp" alt="" loading="lazy"><h3>Лечение</h3><span class="svc__price">от&nbsp;9&nbsp;000&nbsp;₽</span><span class="svc__text">Лечим кариес и каналы под микроскопом. Делаем снимок до начала и после, оба отдаём вам.</span><span class="svc__time">за зуб, 1–2 часа</span></a></li>
+            <li class="svc"><a href="services/index.html#implants"><img class="svc__pic" src="img/service-3.webp" alt="" loading="lazy"><h3>Имплантация</h3><span class="svc__price">от&nbsp;78&nbsp;000&nbsp;₽</span><span class="svc__text">Ставим имплантат по шаблону, рассчитанному на снимке. Через 3–4 месяца закрываем коронкой.</span><span class="svc__time">с коронкой, 4 визита за 4–6 месяцев</span></a></li>
+            <li class="svc"><a href="veneers/index.html"><img class="svc__pic" src="img/service-4.webp" alt="" loading="lazy"><h3>Виниры</h3><span class="svc__price">от&nbsp;48&nbsp;000&nbsp;₽</span><span class="svc__text">Форму сначала примеряем на временном материале. Керамику делаем, когда форма вам понравилась.</span><span class="svc__time">за зуб, 3 визита за 3 недели</span></a></li>
+            <li class="svc"><a href="services/index.html#aligners"><img class="svc__pic" src="img/service-5.webp" alt="" loading="lazy"><h3>Элайнеры</h3><span class="svc__price">от&nbsp;190&nbsp;000&nbsp;₽</span><span class="svc__text">Двигаем зубы прозрачными каппами. Весь путь по шагам видно на модели ещё до первой каппы.</span><span class="svc__time">за весь курс, 9–18 месяцев</span></a></li>
+            <li class="svc"><a href="services/index.html#whitening"><img class="svc__pic" src="img/service-6.webp" alt="" loading="lazy"><h3>Отбеливание</h3><span class="svc__price">от&nbsp;29&nbsp;000&nbsp;₽</span><span class="svc__text">Осветляем гелем, который включается от лампы. Тон замеряем по шкале до процедуры и после неё.</span><span class="svc__time">за визит, 1,5 часа</span></a></li>
+          </ul>
+          <a class="link" href="services/index.html">Все цены и&nbsp;этапы</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" aria-labelledby="visit-title">
+      <div class="wrap">
+        <div class="visit__top">
+          <h2 id="visit-title">Приходите на&nbsp;сорок минут</h2>
+          <p>Снимок и план стоят 3&nbsp;500&nbsp;₽. Они остаются у&nbsp;вас, даже если лечиться вы решите в&nbsp;другом месте.</p>
+        </div>
+        <ol class="minutes" data-minutes>
+          <li><b>0<small> мин</small></b><h3>Разговор</h3><p>Что беспокоит, чего боитесь, сколько готовы потратить.</p></li>
+          <li><b>10<small> мин</small></b><h3>Снимок</h3><p>Стоя, несколько секунд. Сразу смотрим его вместе на экране.</p></li>
+          <li><b>25<small> мин</small></b><h3>План</h3><p>Что лечить сейчас, что подождёт и сколько стоит каждая строка.</p></li>
+          <li><b>40<small> мин</small></b><h3>Домой</h3><p>План остаётся у вас. Решать в кресле не просим.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="doctors" id="doctors" aria-labelledby="doctors-title" tabindex="-1">
+      <div class="wrap">
+        <div class="doctors__top">
+          <h2 id="doctors-title">Кто лечит</h2>
+          <a class="link" href="doctors/index.html">Все о&nbsp;врачах</a>
+        </div>
+        <div class="doctors__list" data-doctors>
+          <article class="doctor"><a class="doctor__photo" href="doctors/index.html#sotnikov"><img src="img/doctor-2.webp" alt="Илья Сотников, подробнее" loading="lazy"></a><h3>Илья Сотников</h3><p class="doctor__role">Хирург-имплантолог</p></article>
+          <article class="doctor"><a class="doctor__photo" href="doctors/index.html#levitskaya"><img src="img/doctor-1.webp" alt="Марина Левицкая, подробнее" loading="lazy"></a><h3>Марина Левицкая</h3><p class="doctor__role">Стоматолог-ортопед</p></article>
+          <article class="doctor"><a class="doctor__photo" href="doctors/index.html#danilova"><img src="img/doctor-3.webp" alt="Вера Данилова, подробнее" loading="lazy"></a><h3>Вера Данилова</h3><p class="doctor__role">Ортодонт</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="come" data-tone="mint" id="booking" data-cta-stop aria-labelledby="come-title" tabindex="-1">
+      <div class="wrap">
+        <div>
+          <h2 id="come-title">Начните с&nbsp;осмотра и&nbsp;плана</h2>
+          <p>Что лечить сейчас, что подождёт и&nbsp;сколько стоит каждая строка.</p>
+        </div>
+        <div class="come__act">
+          <div class="come__days" data-days></div>
+          <a class="button" href="contacts/index.html#booking" data-book data-service="">Выбрать другое время</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал и кнопку записи внизу экрана рисует js/layout.js -->
+  <footer class="footer" data-footer><div class="wrap"><p>Концепт студии Scafus. Клиника, врачи и цены вымышлены.</p></div></footer>
+</body>
+</html>

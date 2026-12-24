@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Услуги и цены — Эмаль</title>
+  <meta name="description" content="Шесть услуг стоматологии «Эмаль»: что входит, этапы, сколько длится и сколько стоит. Концепт студии Scafus.">
+  <meta name="theme-color" content="#9DEBDC">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/booking.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <!-- js: есть скрипты; arriving: пришли с другой страницы -->
+  <script>(function(d){d.classList.add("js");try{if(sessionStorage.getItem("emal-wipe")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("arriving");sessionStorage.removeItem("emal-wipe")}catch(e){}})(document.documentElement)</script>
+  <script src="../vendor/lenis.min.js" defer></script>
+  <script src="../js/data.js" defer></script>
+  <script src="../js/clinic.js" defer></script>
+  <script src="../js/layout.js" defer></script>
+  <script src="../js/pages.js" defer></script>
+  <script src="../js/booking.js" defer></script>
+  <script src="../js/site.js" defer></script>
+</head>
+<body data-page="services">
+  <a class="skip" href="#main">К содержанию</a>
+
+  <!-- Простая шапка на случай, если скрипты не загрузились. Полную шапку рисует js/layout.js -->
+  <header class="header is-mint" data-header>
+    <a class="wordmark wordmark--text" href="../index.html">Эмаль</a>
+    <nav class="nav" aria-label="Основное меню">
+        <a href="../services/index.html" aria-current="page">Услуги и цены</a>
+        <a href="../veneers/index.html">Виниры</a>
+        <a href="../plan/index.html">План лечения</a>
+        <a href="../doctors/index.html">Врачи</a>
+        <a href="../contacts/index.html">Контакты</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section class="head" data-tone="mint" aria-labelledby="page-title">
+      <div class="wrap">
+        <h1 id="page-title">Услуги и&nbsp;цены</h1>
+        <p>Шесть направлений. Цены ориентировочные, точная сумма будет после осмотра и&nbsp;до&nbsp;начала лечения.</p>
+      </div>
+    </section>
+
+    <div>
+      <nav class="catalog__nav" aria-label="Услуги на этой странице"><ol class="wrap" data-catalog-nav></ol></nav>
+      <div data-catalog></div>
+      <noscript><div class="wrap"><p>Список загружает скрипт. Включите JavaScript, чтобы его увидеть.</p></div></noscript>
+    </div>
+
+    <section class="come" data-tone="mint" data-cta-stop aria-labelledby="cta-title">
+      <div class="wrap">
+        <div>
+          <h2 id="cta-title">Начните со&nbsp;снимка</h2>
+          <p>Первый визит: снимок и план с ценой. Дальше решаете вы.</p>
+        </div>
+        <div class="come__act"><a class="button" href="../contacts/index.html#booking" data-book>Записаться</a></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал рисует js/layout.js -->
+  <footer class="footer" data-footer><div class="wrap"><p>Концепт студии Scafus. Клиника, врачи и цены вымышлены.</p></div></footer>
+</body>
+</html>
